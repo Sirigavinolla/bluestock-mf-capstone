@@ -1,0 +1,6 @@
+fund_master: 40 rows, 3 funds use a proxy benchmark
+nav_history: 46000 raw -> 46000 clean rows; duplicates removed 0, NAV<=0 0, gaps forward-filled 0
+scheme_performance: 40 rows; anomalies flagged: 3
+investor_transactions: 32778 -> 32778 rows; SIPs below Rs.500 flagged: 880
+monthly_sip_inflows: flagged repeated values, 2025-04 new-accounts outlier, 2025-01 SIP AUM break
+Wrote 10 cleaned CSVs to C:\Users\Shirisha\Downloads\bluestock_mf_capstone_day1\bluestock_mf_capstone\data\processed

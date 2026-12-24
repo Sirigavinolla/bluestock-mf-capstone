@@ -31,10 +31,19 @@ python scripts/data_ingestion.py    # profiles all 10 CSVs, writes reports/data_
 python scripts/live_nav_fetch.py    # downloads live NAV for 6 schemes into data/raw/live/
 ```
 
+## Day 2: how to run
+
+```
+python scripts/clean_data.py     # raw -> data/processed (10 cleaned CSVs) + reports/cleaning_log.txt
+python scripts/load_db.py        # builds bluestock_mf.db from sql/schema.sql and verifies row counts
+python scripts/run_queries.py    # runs the analytical queries in sql/queries.sql
+```
+Schema: `sql/schema.sql`. Column definitions: `data_dictionary.md`.
+
 ## Progress
 
 - [x] Day 1: setup + ingestion
-- [ ] Day 2: cleaning + database
+- [x] Day 2: cleaning + database
 - [ ] Day 3: EDA
 - [ ] Day 4: performance analytics
 - [ ] Day 5: dashboard
